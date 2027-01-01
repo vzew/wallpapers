@@ -19,7 +19,7 @@ This repository contains a collection of high-quality wallpapers in multiple for
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/6hax/wallpapers.git
+   git clone https://github.com/vzew/wallpapers.git
    ```
 2. **Browse wallpapers:**
    Navigate to the `images/wallpapers/` directory to view all available wallpapers.
